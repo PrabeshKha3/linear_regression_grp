@@ -1,0 +1,4 @@
+sklearn-learning/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
