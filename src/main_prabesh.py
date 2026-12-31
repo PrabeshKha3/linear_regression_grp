@@ -1,9 +1,8 @@
 import pandas as pd 
+from pathlib import Path 
 
-df = pd.read_csv("data.csv")
+BASE_DIR = Path(__file__).resolve().parent.parent
 
-print("Shape: ", df.shape)
 
-print("\nFirst 5 rows: ", df.head())
+df = pd.read_csv(BASE_DIR / "data" / "data.csv")
 
-print("\nSummary stats: ", df.describe())
